@@ -1,0 +1,812 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suji K - Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6c3ce0;
+            --primary-light: #8b5cf6;
+            --accent: #0ea5e9;
+            --dark: #1a1a2e;
+            --dark-2: #2d2d44;
+            --text: #1e293b;
+            --text-light: #64748b;
+            --border: #e2e8f0;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --success: #10b981;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.6;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .resume-page {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: var(--white);
+        }
+
+        /* ===== HEADER ===== */
+        .resume-header {
+            background: linear-gradient(135deg, var(--dark) 0%, #2d1b69 50%, var(--primary) 100%);
+            color: white;
+            padding: 36px 40px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .resume-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .resume-header::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(14, 165, 233, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .header-name h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 4px;
+        }
+
+        .header-name h1 span {
+            color: var(--accent);
+        }
+
+        .header-name h2 {
+            font-size: 14px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.85);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .header-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            align-items: flex-end;
+            font-size: 11.5px;
+        }
+
+        .header-contact a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-contact i {
+            color: var(--accent);
+            width: 14px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .header-tagline {
+            margin-top: 14px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 550px;
+            line-height: 1.7;
+            border-left: 3px solid var(--accent);
+            padding-left: 12px;
+        }
+
+        /* ===== BODY LAYOUT ===== */
+        .resume-body {
+            display: grid;
+            grid-template-columns: 1fr 0.85fr;
+            gap: 0;
+        }
+
+        .main-col {
+            padding: 28px 30px 28px 40px;
+        }
+
+        .side-col {
+            padding: 28px 40px 28px 24px;
+            background: var(--bg-light);
+            border-left: 1px solid var(--border);
+        }
+
+        /* ===== SECTION STYLES ===== */
+        .section {
+            margin-bottom: 22px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-heading {
+            font-family: 'Outfit', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-heading i {
+            font-size: 14px;
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .section-heading::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, var(--border), transparent);
+        }
+
+        /* ===== EXPERIENCE ===== */
+        .exp-item {
+            margin-bottom: 16px;
+            position: relative;
+            padding-left: 16px;
+            border-left: 2px solid var(--border);
+        }
+
+        .exp-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 4px;
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .exp-title {
+            font-weight: 700;
+            font-size: 13.5px;
+            color: var(--text);
+        }
+
+        .exp-subtitle {
+            font-size: 11.5px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-top: 1px;
+        }
+
+        .exp-desc {
+            font-size: 11px;
+            color: var(--text-light);
+            margin-top: 5px;
+            line-height: 1.7;
+        }
+
+        .exp-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .exp-tag {
+            font-size: 9px;
+            padding: 2px 8px;
+            background: rgba(108, 60, 224, 0.08);
+            color: var(--primary);
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        /* ===== PROJECTS ===== */
+        .project-item {
+            margin-bottom: 14px;
+            padding: 12px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        .project-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .project-name {
+            font-weight: 700;
+            font-size: 12.5px;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .project-name i {
+            color: var(--primary);
+            font-size: 10px;
+        }
+
+        .project-desc {
+            font-size: 10.5px;
+            color: var(--text-light);
+            margin-top: 4px;
+            line-height: 1.6;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .project-tech span {
+            font-size: 9px;
+            padding: 2px 7px;
+            background: rgba(14, 165, 233, 0.08);
+            color: var(--accent);
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        /* ===== SKILLS ===== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 10px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .skill-item i {
+            font-size: 14px;
+            width: 18px;
+            text-align: center;
+        }
+
+        /* ===== EDUCATION ===== */
+        .edu-item {
+            margin-bottom: 12px;
+            padding-left: 16px;
+            border-left: 2px solid var(--border);
+            position: relative;
+        }
+
+        .edu-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 4px;
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        .edu-title {
+            font-weight: 700;
+            font-size: 12px;
+            color: var(--text);
+        }
+
+        .edu-desc {
+            font-size: 10.5px;
+            color: var(--text-light);
+            margin-top: 2px;
+            line-height: 1.6;
+        }
+
+        /* ===== ACHIEVEMENTS ===== */
+        .achieve-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 8px;
+            font-size: 10.5px;
+            line-height: 1.5;
+        }
+
+        .achieve-item i {
+            color: var(--success);
+            font-size: 8px;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        .achieve-item strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .achieve-item span {
+            color: var(--text-light);
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+
+            body {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .resume-page {
+                max-width: none;
+                box-shadow: none;
+            }
+
+            .no-print {
+                display: none !important;
+            }
+        }
+
+        /* ===== SCREEN STYLES ===== */
+        @media screen {
+            body {
+                background: #e2e8f0;
+                padding: 30px 20px;
+            }
+
+            .resume-page {
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+                border-radius: 4px;
+                overflow: hidden;
+            }
+
+            .print-bar {
+                max-width: 210mm;
+                margin: 0 auto 16px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .print-bar p {
+                font-family: 'Inter', sans-serif;
+                font-size: 13px;
+                color: var(--text-light);
+            }
+
+            .print-btn {
+                font-family: 'Inter', sans-serif;
+                padding: 10px 28px;
+                background: linear-gradient(135deg, var(--primary), var(--primary-light));
+                color: white;
+                border: none;
+                border-radius: 8px;
+                font-size: 13px;
+                font-weight: 600;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                transition: transform 0.2s, box-shadow 0.2s;
+            }
+
+            .print-btn:hover {
+                transform: translateY(-1px);
+                box-shadow: 0 6px 20px rgba(108, 60, 224, 0.4);
+            }
+        }
+        /* ===== MOBILE RESPONSIVE ===== */
+        @media screen and (max-width: 700px) {
+            body {
+                padding: 10px 8px;
+            }
+
+            .print-bar {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+                padding: 0 10px;
+            }
+
+            .resume-header {
+                padding: 24px 20px 20px;
+            }
+
+            .header-top {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            .header-name h1 {
+                font-size: 26px;
+            }
+
+            .header-name h2 {
+                font-size: 12px;
+            }
+
+            .header-contact {
+                align-items: flex-start;
+                font-size: 11px;
+            }
+
+            .header-tagline {
+                font-size: 11px;
+                margin-top: 12px;
+            }
+
+            .resume-body {
+                grid-template-columns: 1fr;
+            }
+
+            .main-col {
+                padding: 20px;
+            }
+
+            .side-col {
+                padding: 20px;
+                border-left: none;
+                border-top: 1px solid var(--border);
+            }
+
+            .section-heading {
+                font-size: 12px;
+                letter-spacing: 1.5px;
+            }
+
+            .section-heading i {
+                width: 24px;
+                height: 24px;
+                font-size: 12px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 6px;
+            }
+
+            .skill-item {
+                font-size: 10px;
+                padding: 6px 8px;
+            }
+
+            .project-item {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Print Bar (screen only) -->
+    <div class="print-bar no-print">
+        <p>Preview your resume, then save as PDF</p>
+        <button class="print-btn" onclick="window.print()">
+            <i class="fa-solid fa-download"></i> Save as PDF
+        </button>
+    </div>
+
+    <div class="resume-page">
+        <!-- ===== HEADER ===== -->
+        <div class="resume-header">
+            <div class="header-content">
+                <div class="header-top">
+                    <div class="header-name">
+                        <h1>Suji <span>K</span></h1>
+                        <h2>Full Stack Web Developer</h2>
+                    </div>
+                    <div class="header-contact">
+                        <a href="mailto:suji24387@gmail.com">
+                            <i class="fa-solid fa-envelope"></i> suji24387@gmail.com
+                        </a>
+                        <a href="tel:+916382283246">
+                            <i class="fa-solid fa-phone"></i> +91 6382283246
+                        </a>
+                        <a href="#">
+                            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                        </a>
+                        <a href="#">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <p class="header-tagline">
+                    Passionate and motivated Full Stack Web Developer skilled in HTML, CSS, JavaScript, PHP & MySQL. 
+                    Experienced in building responsive, user-friendly and scalable web applications with a strong foundation 
+                    in both front-end aesthetics and back-end logic.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===== BODY ===== -->
+        <div class="resume-body">
+            <!-- LEFT COLUMN -->
+            <div class="main-col">
+
+                <!-- Experience -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-briefcase"></i> Experience
+                    </h3>
+                    <div class="exp-item">
+                        <div class="exp-title">Intern — V2X Innovations</div>
+                        <div class="exp-subtitle">Internship · 30 Days · V2X Technology & Smart Transportation</div>
+                        <p class="exp-desc">
+                            Completed a 30-day internship at V2X Innovations, gaining hands-on exposure to V2X (Vehicle-to-Everything) 
+                            technology, connected vehicles, automotive communication systems, and smart transportation solutions. 
+                            Improved technical and problem-solving skills through practical exposure.
+                        </p>
+                        <div class="exp-tags">
+                            <span class="exp-tag">V2X Communication</span>
+                            <span class="exp-tag">Connected Vehicles</span>
+                            <span class="exp-tag">Smart Transport</span>
+                            <span class="exp-tag">Automotive Systems</span>
+                        </div>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-title">AI Full Stack Web Development Intern</div>
+                        <div class="exp-subtitle">Industry Internship · Full Stack & AI Integration</div>
+                        <p class="exp-desc">
+                            Completed a comprehensive internship covering full stack web development with AI integration. 
+                            Delivered an end-to-end E-commerce Website with product listings, cart, checkout & admin panel. 
+                            Gained hands-on experience across the complete software development lifecycle.
+                        </p>
+                        <div class="exp-tags">
+                            <span class="exp-tag">Full Stack Dev</span>
+                            <span class="exp-tag">Web App Design</span>
+                            <span class="exp-tag">Java / OOP</span>
+                            <span class="exp-tag">JavaScript</span>
+                            <span class="exp-tag">Python & AI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-code"></i> Projects
+                    </h3>
+                    <div class="project-item">
+                        <div class="project-name">
+                            <i class="fa-solid fa-taxi"></i> Taxi Booking Website
+                        </div>
+                        <p class="project-desc">
+                            A full stack taxi booking platform with user booking functionality, secure database integration and comprehensive admin management system.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-name">
+                            <i class="fa-solid fa-shirt"></i> Hoodies E-Commerce Website
+                        </div>
+                        <p class="project-desc">
+                            A luxury fashion e-commerce platform for hoodies with product browsing, shopping cart, user authentication and secure checkout functionality.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-trophy"></i> Achievements
+                    </h3>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>DAF Technology Applications</strong> <span>— FutureSkills Prime (NASSCOM) Completion Certificate</span></div>
+                    </div>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>AI Skill Camp</strong> <span>— NoviTech R&D Private Limited Completion Certificate</span></div>
+                    </div>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>Paper Presentation</strong> <span>— National Level Technical Symposium</span></div>
+                    </div>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>Research Paper</strong> <span>— Human Digital Twin Based Behavioural Analysis for Fake Profile Detection</span></div>
+                    </div>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>Research Publication (IJRAR)</strong> <span>— IoT Solution for Sustainable Agriculture</span></div>
+                    </div>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>International Conference</strong> <span>— IoT Solution for Sustainable Agriculture</span></div>
+                    </div>
+                    <div class="achieve-item">
+                        <i class="fa-solid fa-circle"></i>
+                        <div><strong>IP Utsav</strong> <span>— AICTE & Ministry of Education</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="side-col">
+
+                <!-- Skills -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-cubes"></i> Skills
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fa-brands fa-html5" style="color: #E34F26;"></i> HTML5
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i> CSS3
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-brands fa-js" style="color: #F7DF1E;"></i> JavaScript
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-brands fa-bootstrap" style="color: #7952B3;"></i> Bootstrap
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-brands fa-php" style="color: #777BB4;"></i> PHP
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-solid fa-database" style="color: #4479A1;"></i> MySQL
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-brands fa-git-alt" style="color: #F05032;"></i> Git & GitHub
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-solid fa-server" style="color: #FB503B;"></i> XAMPP
+                        </div>
+                        <div class="skill-item" style="grid-column: 1 / -1;">
+                            <i class="fa-solid fa-mobile-screen" style="color: #0ea5e9;"></i> Responsive Design
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-graduation-cap"></i> Education
+                    </h3>
+                    <div class="edu-item">
+                        <div class="edu-title">Bachelor of Engineering</div>
+                        <p class="edu-desc">
+                            Graduated with strong fundamentals in software engineering, database management, and computer science principles.
+                        </p>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-title">Higher Secondary Education</div>
+                        <p class="edu-desc">
+                            Completed higher secondary education with a focus on computer science and mathematics.
+                        </p>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-title">SSLC</div>
+                        <p class="edu-desc">
+                            Golden Rays Matriculation School, Kadayampatty.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interests -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-heart"></i> Interests
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fa-solid fa-robot" style="color: var(--primary);"></i> AI & ML
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-solid fa-globe" style="color: var(--accent);"></i> Web Dev
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-solid fa-seedling" style="color: var(--success);"></i> IoT
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-solid fa-shield-halved" style="color: #ef4444;"></i> Cybersecurity
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="section">
+                    <h3 class="section-heading">
+                        <i class="fa-solid fa-language"></i> Languages
+                    </h3>
+                    <div class="skill-item" style="margin-bottom: 6px;">
+                        <i class="fa-solid fa-comment" style="color: var(--primary);"></i> Tamil (Native)
+                    </div>
+                    <div class="skill-item">
+                        <i class="fa-solid fa-comment" style="color: var(--accent);"></i> English (Professional)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-trigger print when opened from the portfolio download button
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('print') === 'true') {
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    window.print();
+                }, 500);
+            });
+        }
+    </script>
+</body>
+</html>
