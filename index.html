@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suji K - Full Stack Web Developer</title>
+    <meta name="description" content="Portfolio of Suji K, a Fresher Full Stack Web Developer passionate about building responsive, user-friendly and scalable web applications.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">Suji<span>K</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text reveal slide-up">
+                    <h3 class="greeting">Hi, I'm</h3>
+                    <h1 class="name">Suji K</h1>
+                    <h2 class="role">Fresher Full Stack Web Developer</h2>
+                    <p class="summary">Passionate developer who builds responsive, user-friendly and scalable web applications using modern technologies.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="resume.html?print=true" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-download"></i> Download Resume</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal fade-in">
+                    <!-- Neenga unga photo-va inga podanum. Example: src="my-photo.jpg" -->
+                    <img src="your-profile-photo.jpg" alt="Suji K" class="hero-image glass-panel">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>About Me</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-content grid-2 reveal slide-up">
+                    <div class="about-image-container glass-panel">
+                        <!-- Neenga unga about photo-va inga podanum -->
+                        <img src="your-about-photo.jpg" alt="Coding workspace" class="about-image">
+                    </div>
+                    <div class="about-text glass-panel">
+                        <h3>Creative solutions for complex problems.</h3>
+                        <p>I am a dedicated software engineer with a passion for building innovative web applications. I specialize in both front-end aesthetics and back-end logic, ensuring every project is not only beautiful but also robust and scalable.</p>
+                        <p>With years of experience working on diverse projects, I have developed a strong problem-solving mindset and a keen eye for detail. I am constantly learning and adapting to new technologies to deliver the best possible results.</p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Technical Skills</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid reveal fade-in">
+                    <!-- Frontend -->
+                    <div class="skill-card glass-panel">
+                        <i class="fa-brands fa-html5 skill-icon" style="color: #E34F26;"></i>
+                        <h4>HTML5</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Frontend</span>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <i class="fa-brands fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                        <h4>CSS3</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Frontend</span>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <i class="fa-brands fa-js skill-icon" style="color: #F7DF1E;"></i>
+                        <h4>JavaScript</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Frontend</span>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <i class="fa-brands fa-bootstrap skill-icon" style="color: #7952B3;"></i>
+                        <h4>Bootstrap</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Frontend</span>
+                    </div>
+                    
+                    <!-- Backend & Database -->
+                    <div class="skill-card glass-panel">
+                        <i class="fa-brands fa-php skill-icon" style="color: #777BB4;"></i>
+                        <h4>PHP</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Backend</span>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <i class="fa-solid fa-database skill-icon" style="color: #4479A1;"></i>
+                        <h4>MySQL</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Database</span>
+                    </div>
+                    
+                    <!-- Tools -->
+                    <div class="skill-card glass-panel">
+                        <i class="fa-brands fa-git-alt skill-icon" style="color: #F05032;"></i>
+                        <h4>Git & GitHub</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Version Control</span>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <i class="fa-solid fa-server skill-icon" style="color: #FB503B;"></i>
+                        <h4>XAMPP</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Server Tool</span>
+                    </div>
+                    <div class="skill-card glass-panel" style="grid-column: 1 / -1; max-width: 300px; justify-self: center;">
+                        <i class="fa-solid fa-mobile-screen skill-icon" style="color: #0ea5e9;"></i>
+                        <h4>Responsive Design</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Web Design</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="work-experience section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Work Experience</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <!-- Experience Cards Container -->
+                <div class="exp-cards-container reveal slide-up">
+
+                    <!-- ====== Card 1: AI Full Stack Internship ====== -->
+                    <div class="exp-bento-grid">
+
+                        <!-- Left: Main Internship Card with animated border -->
+                        <div class="exp-main-card">
+                            <div class="exp-card-glow"></div>
+                            <div class="exp-card-content">
+                                <!-- Top Row: Badge + Status -->
+                                <div class="exp-card-header">
+                                    <span class="exp-type-pill">
+                                        <i class="fa-solid fa-briefcase"></i>
+                                        INTERNSHIP
+                                    </span>
+                                    <span class="exp-status-chip">
+                                        <span class="exp-status-pulse"></span>
+                                        Completed
+                                    </span>
+                                </div>
+
+                                <!-- Title Area -->
+                                <h3 class="exp-role-title">AI Full Stack Web Development</h3>
+                                <p class="exp-role-subtitle">Industry Internship · Full Stack · AI Integration</p>
+
+                                <!-- Journey Progress Steps -->
+                                <div class="exp-journey">
+                                    <div class="exp-journey-track"></div>
+                                    <div class="exp-journey-track-fill"></div>
+                                    <div class="exp-step completed">
+                                        <div class="exp-step-dot">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="exp-step-label">Onboarding</span>
+                                    </div>
+                                    <div class="exp-step completed">
+                                        <div class="exp-step-dot">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="exp-step-label">Training</span>
+                                    </div>
+                                    <div class="exp-step completed">
+                                        <div class="exp-step-dot">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="exp-step-label">Development</span>
+                                    </div>
+                                    <div class="exp-step completed">
+                                        <div class="exp-step-dot">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="exp-step-label">Delivery</span>
+                                    </div>
+                                </div>
+
+                                <!-- Deliverable Highlight -->
+                                <div class="exp-deliverable">
+                                    <div class="exp-deliverable-icon">
+                                        <i class="fa-solid fa-trophy"></i>
+                                    </div>
+                                    <div class="exp-deliverable-text">
+                                        <h6>Key Deliverable</h6>
+                                        <p>Full E-commerce Website — end-to-end with product listings, cart, checkout & admin panel</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Stacked Cards -->
+                        <div class="exp-side-stack">
+
+                            <!-- Completion Ring Card -->
+                            <div class="exp-ring-card glass-panel">
+                                <div class="exp-ring-wrapper">
+                                    <svg class="exp-ring-svg" viewBox="0 0 120 120">
+                                        <circle class="exp-ring-bg" cx="60" cy="60" r="52" />
+                                        <circle class="exp-ring-progress" cx="60" cy="60" r="52" />
+                                    </svg>
+                                    <div class="exp-ring-text">
+                                        <span class="exp-ring-percent">100</span>
+                                        <span class="exp-ring-label">%</span>
+                                    </div>
+                                </div>
+                                <div class="exp-ring-info">
+                                    <h5>Internship Complete</h5>
+                                    <p>All milestones achieved</p>
+                                </div>
+                            </div>
+
+                            <!-- Skills Covered - Floating Chips -->
+                            <div class="exp-skills-card glass-panel">
+                                <h5 class="exp-skills-title">
+                                    <i class="fa-solid fa-code"></i>
+                                    Skills Acquired
+                                </h5>
+                                <div class="exp-floating-chips">
+                                    <span class="exp-chip" style="--chip-delay: 0s; --chip-color: #3b82f6;">
+                                        <i class="fa-brands fa-html5"></i> Full Stack Web Dev
+                                    </span>
+                                    <span class="exp-chip" style="--chip-delay: 0.1s; --chip-color: #8b5cf6;">
+                                        <i class="fa-solid fa-mobile-screen"></i> Web App Design
+                                    </span>
+                                    <span class="exp-chip" style="--chip-delay: 0.2s; --chip-color: #f97316;">
+                                        <i class="fa-brands fa-java"></i> Java / OOP
+                                    </span>
+                                    <span class="exp-chip" style="--chip-delay: 0.3s; --chip-color: #eab308;">
+                                        <i class="fa-brands fa-js"></i> JavaScript
+                                    </span>
+                                    <span class="exp-chip" style="--chip-delay: 0.4s; --chip-color: #10b981;">
+                                        <i class="fa-brands fa-python"></i> Python & AI
+                                    </span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>                    <!-- ====== Card 2: V2X Innovations Internship ====== -->
+                    <div class="v2x-simple-card glass-panel reveal slide-up">
+                        <div class="v2x-card-left">
+                            <div class="v2x-badge-row">
+                                <span class="v2x-pill"><i class="fa-solid fa-car"></i> INTERNSHIP</span>
+                                <span class="v2x-done-chip"><span class="v2x-dot-pulse"></span> Completed</span>
+                            </div>
+                            <h3 class="v2x-company">V2X Innovations</h3>
+                            <p class="v2x-role">Intern &nbsp;·&nbsp; 30 Days</p>
+                            <p class="v2x-desc">
+                                Successfully completed a 30-day internship at V2X Innovations, gaining practical exposure to
+                                Vehicle-to-Everything (V2X) technology, connected vehicles, and smart transportation systems.
+                            </p>
+                        </div>
+                        <div class="v2x-card-right">
+                            <div class="v2x-circle-wrap">
+                                <svg viewBox="0 0 100 100" class="v2x-ring-svg">
+                                    <circle cx="50" cy="50" r="42" class="v2x-ring-bg"/>
+                                    <circle cx="50" cy="50" r="42" class="v2x-ring-fill"/>
+                                </svg>
+                                <div class="v2x-circle-text">
+                                    <span class="v2x-circle-num">30</span>
+                                    <span class="v2x-circle-sub">Days</span>
+                                </div>
+                            </div>
+                            <p class="v2x-circle-label">Internship<br>Completed ✓</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Featured Projects</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="projects-grid reveal slide-up">
+                    <!-- Taxi Booking Website -->
+                    <div class="project-card glass-panel">
+                        <div class="project-image">
+                            <img src="taxi-project-photo.png" alt="Taxi Booking Platform">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary"><i class="fa-solid fa-link"></i> Live Demo</a>
+                                <a href="#" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Taxi Booking Website</h3>
+                            <p>A full stack taxi booking platform with user booking functionality, secure database integration and comprehensive admin management.</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hoodies E-Commerce Website -->
+                    <div class="project-card glass-panel">
+                        <div class="project-image">
+                            <img src="hoodies-project-photo.png" alt="Hoodies E-Commerce Platform">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary"><i class="fa-solid fa-link"></i> Live Demo</a>
+                                <a href="#" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Hoodies E-Commerce Website</h3>
+                            <p>A luxury fashion e-commerce platform for hoodies with product browsing, shopping cart, user authentication and secure checkout functionality.</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="skills section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Achievements & Certifications</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="timeline reveal fade-in">
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>DAF Technology Applications</h3>
+                            <h4>FutureSkills Prime (NASSCOM)</h4>
+                            <p>Completion Certificate</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>Artificial Intelligence Skill Camp</h3>
+                            <h4>NoviTech R&D Private Limited</h4>
+                            <p>Completion Certificate</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>Paper Presentation</h3>
+                            <h4>National Level Technical Symposium</h4>
+                            <p>Presented technical concepts to an expert panel.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>Research Paper Presentation</h3>
+                            <h4>Human Digital Twin Based Behavioural Analysis for Fake Profile Detection</h4>
+                            <p>Presented innovative research on digital twins and cybersecurity.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>Research Paper Publication</h3>
+                            <h4>IoT Solution for Sustainable Agriculture (IJRAR)</h4>
+                            <p>Published peer-reviewed research advancing agricultural technology through IoT.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>International Conference Participation</h3>
+                            <h4>IoT Solution for Sustainable Agriculture</h4>
+                            <p>Active participation in presenting sustainable tech solutions globally.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>IP Utsav</h3>
+                            <h4>AICTE & Ministry of Education</h4>
+                            <p>Active participation and contribution in intellectual property awareness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="experience section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Education</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="timeline reveal fade-in">
+                    <!-- Academic Placeholder -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>Bachelor of Engineering</h3>
+                            <p>Graduated with strong fundamentals in software engineering, database management, and computer science principles.</p>
+                        </div>
+                    </div>
+                    <!-- School Placeholder -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h3>Higher Secondary Education</h3>
+                            <p>Completed higher secondary education with a focus on computer science and mathematics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Get In Touch</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="contact-content grid-2 reveal slide-up">
+                    <div class="contact-info glass-panel">
+                        <h3>Let's build something amazing together.</h3>
+                        <p>I am currently looking for internship and full-time job opportunities. Feel free to reach out!</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span><a href="mailto:suji24387@gmail.com">suji24387@gmail.com</a></span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <span><a href="tel:+916382283246">6382283246</a></span>
+                            </div>
+                        </div>
+                        <div class="social-links" style="margin-top: 2rem;">
+                            <!-- Add Actual LinkedIn URL -->
+                            <a href="#" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                            <!-- Add Actual GitHub URL -->
+                            <a href="#" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                    <form class="contact-form glass-panel">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Suji K. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
